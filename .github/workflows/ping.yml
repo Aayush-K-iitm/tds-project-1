@@ -13,4 +13,5 @@ jobs:
         run: |
           curl -X POST https://aayushkonar-gems.hf.space/ready \
           -H "Content-Type: application/json" \
-          -d '{}' > /dev/null
+          -d '{"status": "ok"}' > /dev/null
+
