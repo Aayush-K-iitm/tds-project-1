@@ -11,4 +11,6 @@ jobs:
     steps:
       - name: Ping HuggingFace Space
         run: |
-          curl -s https://aayushkonar-gems.hf.space/ready > /dev/null
+          curl -X POST https://aayushkonar-gems.hf.space/ready \
+          -H "Content-Type: application/json" \
+          -d '{}' > /dev/null
